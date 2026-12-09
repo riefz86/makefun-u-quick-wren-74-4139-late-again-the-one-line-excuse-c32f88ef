@@ -14,11 +14,14 @@ Why this line: it is a traffic excuse twisted into something new (a funeral
 procession, not a jam), it lands fast in one short sentence, it is darkly funny
 from a genuine surprise, and it stays plausible — a real person walking in late
 could actually say it. It is specific and uncommon, so it is unlikely to be
-duplicated by another entrant.
+duplicated by another entrant. The bounty page showed no entries list to check
+against; per the skill, that list shows only my own entries anyway, so the line
+was chosen to be distinctive on its own merits, not a common phrase.
 
 Requirements for main.py:
 - Write the line exactly as above, with a single trailing newline, to /output/entry.txt.
 - Create the /output directory if it does not exist.
+- Validate the gate before writing: 1-140 characters, exactly one line.
 - No network, no randomness, no reading anything outside the repo: deterministic.
 - Keep the program tiny and hand-written.
 

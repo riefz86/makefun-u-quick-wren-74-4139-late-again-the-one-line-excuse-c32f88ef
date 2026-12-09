@@ -3,6 +3,10 @@
 
 Writes one line -- the funniest single excuse for arriving late that still
 sounds like something a real person would actually say -- to /output/entry.txt.
+
+The line is a traffic excuse twisted into something new: stuck behind a
+funeral procession, where overtaking would feel rude. It lands fast, it is
+specific and uncommon, and a real person walking in late could actually say it.
 """
 
 import os
